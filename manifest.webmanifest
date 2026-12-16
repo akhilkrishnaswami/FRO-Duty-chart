@@ -1,5 +1,6 @@
 
 {
+  "id": "/FRO-Duty-chart/",
   "name": "Staff Attendance Register",
   "short_name": "Attendance",
   "start_url": "./index.html",
